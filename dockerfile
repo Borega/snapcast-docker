@@ -1,4 +1,4 @@
-ARG ALPINE_VERSION=3.21
+ARG ALPINE_VERSION=3.20
 
 # ========================================
 # Stage 1: Build LibreSpot
